@@ -1,0 +1,109 @@
+/* Estilos personalizados de la libreria */
+
+:root {
+    --color-fondo: #f6f1e7;
+    --color-tinta: #2b2420;
+    --color-borgoña: #7a2634;
+    --color-oro: #c9a227;
+    --color-verde: #1f3a34;
+    --color-teal: #2f6f62;
+    --color-linea: #e3dbc8;
+}
+
+body {
+    background-color: var(--color-fondo);
+    color: var(--color-tinta);
+    font-family: "Source Sans 3", sans-serif;
+}
+
+h1, h2, h3, .navbar-brand {
+    font-family: "Fraunces", serif;
+}
+
+h1 {
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.navbar {
+    background-color: var(--color-verde) !important;
+    border-bottom: 3px solid var(--color-oro);
+}
+
+.navbar-brand {
+    font-size: 1.4rem;
+    font-weight: 600;
+}
+
+.nav-link {
+    font-weight: 600;
+}
+
+.nav-link:hover {
+    color: var(--color-oro) !important;
+}
+
+.btn-primary {
+    background-color: var(--color-borgoña);
+    border-color: var(--color-borgoña);
+}
+
+.btn-primary:hover {
+    background-color: #5e1e29;
+    border-color: #5e1e29;
+}
+
+.btn-outline-secondary {
+    color: var(--color-verde);
+    border-color: var(--color-verde);
+}
+
+.btn-outline-secondary:hover {
+    background-color: var(--color-verde);
+    border-color: var(--color-verde);
+}
+
+/* Tarjetas de libros: efecto "lomo de libro" con color segun categoria */
+.card {
+    border: none;
+    border-left: 6px solid var(--color-linea);
+    border-radius: 4px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    transition: transform 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.14);
+}
+
+.card-title {
+    font-family: "Fraunces", serif;
+    font-weight: 600;
+}
+
+.tarjetaLibro[data-categoria="business"] .card { border-left-color: var(--color-borgoña); }
+.tarjetaLibro[data-categoria="psychology"] .card { border-left-color: var(--color-teal); }
+.tarjetaLibro[data-categoria="popular_comp"] .card { border-left-color: var(--color-verde); }
+.tarjetaLibro[data-categoria="mod_cook"] .card,
+.tarjetaLibro[data-categoria="trad_cook"] .card { border-left-color: var(--color-oro); }
+
+/* Tabla de autores */
+table.table-striped thead {
+    font-family: "Fraunces", serif;
+}
+
+table.table-striped tbody tr:hover {
+    background-color: #eef2f0;
+}
+
+/* Hero de inicio */
+.p-5.bg-light {
+    background-color: #fffdf8 !important;
+    border: 1px solid var(--color-linea);
+}
+
+footer {
+    background-color: var(--color-verde) !important;
+    letter-spacing: 0.5px;
+}
